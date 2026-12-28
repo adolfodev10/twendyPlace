@@ -5,6 +5,7 @@ import { AuthProvider } from './contexts/AuthContext';
 import { CartProvider } from './contexts/CartContext';
 import { AdminNotificationProvider } from './contexts/AdminNotificationContext';
 import ProtectedRoute from './components/common/ProtectedRoute';
+import ForgotPassword from './pages/ForgotPassword';
 
 const Store = lazy(() => import('./pages/Store'));
 const AdminDashboard = lazy(() => import('./pages/AdminDashboard'));
@@ -37,6 +38,7 @@ function App() {
                 <Route path="/" element={<Store />} />
                 <Route path="/login" element={<Login />} />
                 <Route path="/register" element={<Register />} />
+                <Route path="/forgot-password" element={<ForgotPassword />} />
 
                 <Route
                   path="/my-orders"
